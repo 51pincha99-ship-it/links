@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!doctype html>
 <html lang="zh-CN">
 <head>
@@ -19,14 +22,14 @@ footer{margin-top:32px;color:#654c38}
 </head>
 <body><main>
 <h1>51品茶官网最新地址</h1>
-<time datetime="2026-12-29">更新时间：2026/12/29</time>
+<time>更新时间：{{ site.data.links['更新时间'] | default: '2026/12/29' | escape }}</time>
 <section>
-<a href="https://o2cc9.pxmzrtnq.cc"><b>51品茶最新入口</b><span>https://o2cc9.pxmzrtnq.cc</span></a>
-<a href="https://app.51pc.me/"><b>51品茶永久地址（需要 VPN）</b><span>https://app.51pc.me/</span></a>
-<a href="https://tanhua.zprxmvkt.cc/"><b>51品茶备用地址</b><span>https://tanhua.zprxmvkt.cc/</span></a>
-<a href="https://51pincha.com/"><b>51品茶永久官网</b><span>https://51pincha.com/</span></a>
-<a href="https://t.me/pincharichangjiaoliu"><b>51品茶 TG 官方群</b><span>https://t.me/pincharichangjiaoliu</span></a>
-<a href="https://o2cc9.pxmzrtnq.cc"><b>51品茶 App 最新地址</b><span>https://o2cc9.pxmzrtnq.cc</span></a>
+<a href="{{ site.data.links['最新入口和App'] | default: 'https://o2cc9.pxmzrtnq.cc' | escape }}"><b>51品茶最新入口</b><span>{{ site.data.links['最新入口和App'] | default: 'https://o2cc9.pxmzrtnq.cc' | escape }}</span></a>
+<a href="{{ site.data.links['永久地址'] | default: 'https://app.51pc.me/' | escape }}"><b>51品茶永久地址（需要 VPN）</b><span>{{ site.data.links['永久地址'] | default: 'https://app.51pc.me/' | escape }}</span></a>
+<a href="{{ site.data.links['备用地址'] | default: 'https://tanhua.zprxmvkt.cc/' | escape }}"><b>51品茶备用地址</b><span>{{ site.data.links['备用地址'] | default: 'https://tanhua.zprxmvkt.cc/' | escape }}</span></a>
+<a href="{{ site.data.links['永久官网'] | default: 'https://51pincha.com/' | escape }}"><b>51品茶永久官网</b><span>{{ site.data.links['永久官网'] | default: 'https://51pincha.com/' | escape }}</span></a>
+<a href="{{ site.data.links['官方群'] | default: 'https://t.me/pincharichangjiaoliu' | escape }}"><b>51品茶 TG 官方群</b><span>{{ site.data.links['官方群'] | default: 'https://t.me/pincharichangjiaoliu' | escape }}</span></a>
+<a href="{{ site.data.links['最新入口和App'] | default: 'https://o2cc9.pxmzrtnq.cc' | escape }}"><b>51品茶 App 最新地址</b><span>{{ site.data.links['最新入口和App'] | default: 'https://o2cc9.pxmzrtnq.cc' | escape }}</span></a>
 </section>
 <h2>失联后如何获取最新地址</h2>
 <p>方法1：向 51品茶 官方邮箱发送任意邮件，即可获取最新地址。</p>
